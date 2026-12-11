@@ -304,7 +304,7 @@ audioPlayer.addEventListener('timeupdate', () => {
             byeMsg.classList.add('show');
             
             setTimeout(() => {
-                window.location.href = 'https://facebook.com/asayman22';
+                window.location.href = 'https://portfolio.tasinmid.com';
             }, 3000);
         }, 500);
         
@@ -327,7 +327,7 @@ audioPlayer.addEventListener('ended', () => {
             byeMsg.classList.add('show');
             
             setTimeout(() => {
-                window.location.href = 'https://facebook.com/asayman22';
+                window.location.href = 'https://portfolio.tasinmid.com';
             }, 3000);
         }, 500);
         
